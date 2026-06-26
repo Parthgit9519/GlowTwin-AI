@@ -6,7 +6,7 @@
 
 - Frontend: https://glow-twin.vercel.app/
 - Backend API: https://glowtwin.onrender.com
-- Source Code: 
+- Source Code: https://github.com/Parthgit9519/GlowTwin-AI.git
 ## 📌 The Problem
 
 Millions of people choose hairstyles and hair colors from Instagram, Pinterest, and celebrity photos without understanding:
@@ -289,8 +289,7 @@ GET  /api/bookings
 ### Clone Repository
 
 ```bash
-git clone https://github.com/RashikaLahoti/GlowTwin.git
-
+https://github.com/Parthgit9519/GlowTwin-AI.git
 cd GlowTwin
 ```
 
